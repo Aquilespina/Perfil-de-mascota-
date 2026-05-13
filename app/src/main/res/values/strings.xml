@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Perfil de Mascota</string>
+    <string name="pet_name">Rocky</string>
+    <string name="pet_description">Rocky es un Golden Retriever muy juguetón y amigable. Le encanta correr en el parque y atrapar pelotas.</string>
+</resources>
